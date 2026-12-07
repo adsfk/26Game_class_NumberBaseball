@@ -24,7 +24,7 @@ python main.py
 
 Google Colab
 
-```
+```python
 !git clone https://github.com/adsfk/26Game_class_NumberBaseball.git
 %cd 26Game_class_NumberBaseball
 %run main.py
@@ -119,7 +119,7 @@ result = GameResult()
 5. 성공 / 실패 확인 및 남은 기회 출력
 6. 3번 이상 시도 후 힌트 처리
 
-기능별로 작성한 코드를 `main.py`에서 실행하여, 코드의 역할을 구분하고 재사용할 수 있도록 게임을 구성했음.
+기능별로 작성한 코드를 `main.py`에서 실행하여, 코드의 역할을 구분하고 재사용할 수 있도록 게임 구성.
 
 ## 사용한 라이브러리
 
