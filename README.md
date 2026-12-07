@@ -3,9 +3,9 @@
 컴퓨터가 랜덤으로 설정한 세자리 숫자를 기회안에 맞히는 게임.
 
 ### 실행 방법 (Usage Example)
-'''python
+```python
 !git clone https://github.com/adsfk/26Game_class_NumberBaseball.git
-'''
+```
 
 ### 플레이 방법
 
