@@ -1,5 +1,5 @@
 # 파일: game/result.py 
-class GameResult: #최우인  
+class GameResult:
     def result(self, ball, strike, out): #볼,스트라이크,아웃 결과 출력
         if strike == 3:
             print('정답!')
@@ -20,3 +20,4 @@ class GameResult: #최우인
             print(f'실패!!')
             return True
         return False
+
