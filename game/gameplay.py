@@ -16,7 +16,7 @@ class GamePlay:
                 if number in history:
                     raise ValueError('이전에 입력한 숫자 조합입니다.')
                 for j in number:
-                    if int(j) not in number_range: #여기 number_range 정답
+                    if int(j) not in number_range: 
                         raise ValueError('난이도 숫자 범위를 확인하세요.')
                 return True
             except ValueError as e:
